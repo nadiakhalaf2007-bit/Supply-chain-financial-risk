@@ -34,5 +34,5 @@ ORDER BY
 # 💡Key Insights & Recommendations
 * Identifying the Primary Risk: Standard Class carries the highest financial threat, contributing to the majority of both revenue at risk and delayed profit.
 * Quantifying Total Exposure: Operational delays across all shipping modes subject the business to **$21M in Gross Revenue at Risk** and **$2M in Delayed Profit**.
-* Strategic Recommendation: Management should review contracts with delivery carries for Standard Class routes or shift shipments to more reliable shipping methods to prevent these delays.
+* Strategic Recommendation: Management should review contracts with delivery carriers for Standard Class routes or shift shipments to more reliable shipping methods to prevent these delays.
 
